@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة gcp_speech للغة APL
 
 التعرف على الكلام. كلمات عربية للغة APL تلف حزمة Python الحقيقية `google.cloud.speech_v1`.
